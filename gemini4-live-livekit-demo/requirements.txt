@@ -1,0 +1,6 @@
+google-genai>=3.7.0
+livekit-agents[google,silero]>=1.9.1
+python-dotenv>=1.0.1
+rich>=13.9.0
+sounddevice>=0.5.1
+numpy>=1.26.0
